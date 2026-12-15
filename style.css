@@ -1,0 +1,141 @@
+/* AMPMOS. Colors from the app icon: black glass, a violet receiver, an orange signature.
+   Violet is the accent, as in the app. Orange means sound. */
+
+:root {
+  --bg: #08070b;
+  --bg-alt: #110f17;
+  --card: #18151f;
+  --fg: #f4f2f8;
+  --muted: #a7a2b4;
+  --line: #2a2536;
+  --accent: #a26bff;
+  --signal: #ff8a24;
+  --glow-a: rgba(162, 107, 255, .26);
+  --glow-b: rgba(255, 138, 36, .18);
+  --max: 1080px;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; display: block; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 720px; }
+
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; background: var(--card); padding: .5rem 1rem; border-radius: 8px; z-index: 10; }
+
+/* Header */
+.site-header { padding: 1.25rem 0; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: flex; align-items: center; gap: .6rem; color: var(--fg); font-weight: 650; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 32px; height: 32px; }
+.site-nav { display: flex; gap: 1.25rem; font-size: .95rem; }
+.site-nav a { color: var(--muted); }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--fg); text-decoration: none; }
+
+/* Hero */
+.hero {
+  position: relative;
+  padding: 4rem 0 3rem;
+  text-align: center;
+  background:
+    radial-gradient(60% 70% at 15% 0%, var(--glow-a), transparent 70%),
+    radial-gradient(60% 70% at 85% 0%, var(--glow-b), transparent 70%);
+}
+.hero .icon { width: 120px; height: 120px; margin: 0 auto 1.5rem; filter: drop-shadow(0 10px 30px rgba(162, 107, 255, .35)); }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.1; letter-spacing: -.02em; }
+.hero .lede { color: var(--muted); font-size: 1.2rem; max-width: 38rem; margin: 1rem auto 2rem; }
+.platforms { color: var(--muted); font-size: .9rem; margin-top: 1rem; letter-spacing: .01em; }
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #12081f;
+  font-weight: 650;
+  padding: .8rem 1.4rem;
+  border-radius: 999px;
+}
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.btn[aria-disabled="true"] { background: var(--card); color: var(--muted); border: 1px solid var(--line); cursor: default; }
+
+/* Screenshots */
+.shots { display: flex; gap: 1.25rem; align-items: center; justify-content: safe center; padding: 1rem 0 3rem; overflow-x: auto; scroll-snap-type: x mandatory; }
+.shots img { width: 240px; flex: 0 0 auto; border-radius: 30px; border: 1px solid var(--line); scroll-snap-align: center; }
+
+/* How a run works */
+.spotlight { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center; }
+.eyebrow { color: var(--signal); font-weight: 650; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .5rem; }
+.steps { list-style: none; counter-reset: step; display: grid; gap: .9rem; }
+.steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.2rem 1rem 3.4rem; position: relative; color: var(--muted); }
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 1.1rem; top: 1rem;
+  width: 1.6rem; height: 1.6rem; border-radius: 50%;
+  background: linear-gradient(180deg, #b98aff, #8a4ff0); color: #12081f;
+  font-weight: 700; font-size: .85rem; display: grid; place-items: center;
+}
+.steps strong { color: var(--fg); }
+
+/* Sections */
+.section { padding: 3.5rem 0; }
+.section.alt { background: var(--bg-alt); }
+.section h2 { font-size: 1.8rem; letter-spacing: -.01em; margin-bottom: 1rem; }
+.section p { color: var(--muted); max-width: 40rem; }
+.section p + p { margin-top: 1rem; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.feature { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 1.4rem; }
+.feature h3 { font-size: 1.05rem; margin-bottom: .4rem; }
+.feature p { font-size: .95rem; }
+
+.sources { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; margin: 1.5rem 0; }
+.sources li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: .45rem 1rem; font-weight: 600; font-size: .95rem; }
+
+/* Article pages (support, privacy) */
+.page { padding: 2.5rem 0 4rem; }
+.page h1 { font-size: 2.2rem; letter-spacing: -.02em; margin-bottom: .5rem; }
+.page .updated { color: var(--muted); font-size: .9rem; margin-bottom: 2rem; }
+.page h2 { font-size: 1.3rem; margin: 2.25rem 0 .6rem; }
+.page h3 { font-size: 1.05rem; margin: 1.5rem 0 .4rem; }
+.page p, .page li { color: #d4d0de; }
+.page p + p { margin-top: .8rem; }
+.page ul, .page ol { padding-left: 1.4rem; margin: .6rem 0; }
+.page li + li { margin-top: .35rem; }
+.page code { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: .05rem .35rem; font-size: .9em; }
+.callout { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 12px; padding: 1rem 1.2rem; margin: 1.25rem 0; }
+.callout p { color: #d4d0de; }
+
+details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .9rem 1.1rem; margin: .7rem 0; }
+details summary { cursor: pointer; font-weight: 600; }
+details[open] summary { margin-bottom: .5rem; }
+details p + p { margin-top: .6rem; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); font-size: .9rem; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; justify-content: space-between; }
+.site-footer nav { display: flex; gap: 1.25rem; }
+.site-footer a { color: var(--muted); }
+.site-footer a:hover { color: var(--fg); }
+.disclaimer { width: 100%; font-size: .82rem; }
+
+@media (max-width: 760px) {
+  .spotlight { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .site-nav { gap: .9rem; font-size: .9rem; }
+  .shots img { width: 200px; }
+}
