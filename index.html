@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AMPMOS · Measure your home theater</title>
-<meta name="description" content="AMPMOS measures every speaker in your surround or Atmos system with your iPhone or iPad and Apple TV, finds the bass problems in your room, and checks what your receiver's room correction did.">
+<title>AMPMOS · Measure and tune your home theater</title>
+<meta name="description" content="AMPMOS measures your home theater or soundbar from your seat with your iPhone or iPad. It tunes a soundbar's own settings for your room, levels every speaker with an Apple TV, finds the bass problems in your room, and checks what your receiver's room correction did.">
 <link rel="canonical" href="https://ampmos.ampcreative.studio/">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:title" content="AMPMOS">
-<meta property="og:description" content="Measure your home theater with iPhone, iPad and Apple TV. Every speaker, every seat, and the bass in between.">
-<meta property="og:image" content="https://ampmos.ampcreative.studio/assets/shots/02-prediction.jpg">
+<meta property="og:description" content="Measure and tune your home theater or soundbar with iPhone, iPad and Apple TV. Every speaker, every seat, and the bass in between.">
+<meta property="og:image" content="https://ampmos.ampcreative.studio/assets/shots/01-soundbar-plan.jpg">
 <meta name="theme-color" content="#08070b">
 <link rel="stylesheet" href="/style.css">
 </head>
@@ -34,7 +34,7 @@
     <div class="wrap">
       <img class="icon" src="/assets/icon-512.png" alt="AMPMOS app icon">
       <h1>Hear what your room is doing.</h1>
-      <p class="lede">AMPMOS measures every speaker in your surround or Atmos system, finds where the bass falls apart, and tells you what to change. It works alongside your receiver's room correction, not instead of it.</p>
+      <p class="lede">AMPMOS measures your system from your seat and tells you what to change. With a soundbar, it works out the best settings for your room. With a receiver, it checks every speaker and works alongside your room correction, not instead of it.</p>
       <!-- Swap for the App Store badge and link once the app is live. -->
       <a class="btn" aria-disabled="true">Coming soon to the App Store</a>
       <p class="platforms">iPhone · iPad · Apple TV</p>
@@ -43,13 +43,31 @@
 
   <div class="wrap">
     <div class="shots" aria-label="Screenshots">
-      <img src="/assets/shots/01-speakers.jpg" alt="A 7.1.4 speaker diagram around the seat, each speaker showing its level against the average, two of them highlighted" loading="lazy" width="598" height="1300">
-      <img src="/assets/shots/02-prediction.jpg" alt="A floor plan of the room colored from most even bass in green to least even in red, with the sub, the main seat and a place to try another sub" loading="lazy" width="598" height="1300">
-      <img src="/assets/shots/03-decay.jpg" alt="Room decay of 0.43 seconds, charted by octave against the range for studio listening rooms, with advice for a lively room" loading="lazy" width="598" height="1300">
+      <img src="/assets/shots/01-soundbar-plan.jpg" alt="Your new settings for a soundbar: Treble to +2, Subwoofer level and Dialogue level to 0, with a chart of before, expected and target, and bass, mids and treble going from heavy and dull to about right" loading="lazy" width="598" height="1300">
+      <img src="/assets/shots/02-soundbar-lock-screen.jpg" alt="The Lock Screen showing the soundbar tuning step, Set your new settings, with the values and a Measure button" loading="lazy" width="598" height="1300">
+      <img src="/assets/shots/03-speakers.jpg" alt="A 7.1.4 speaker diagram around the seat, each speaker showing its level against the average, two of them highlighted" loading="lazy" width="598" height="1300">
+      <img src="/assets/shots/04-bass-prediction.jpg" alt="A floor plan of the room colored from most even bass in green to least even in red, with the sub, the main seat and a place to try another sub" loading="lazy" width="598" height="1300">
+      <img src="/assets/shots/05-room-decay.jpg" alt="Room decay of 0.43 seconds, charted by octave against the range for studio listening rooms, with advice for a lively room" loading="lazy" width="598" height="1300">
     </div>
   </div>
 
-  <section class="section alt" id="run">
+  <section class="section alt" id="soundbar">
+    <div class="wrap spotlight">
+      <div>
+        <p class="eyebrow">Soundbar</p>
+        <h2>Room correction for soundbars that don't have it.</h2>
+        <p>Most soundbars give you bass, treble and a few levels, and no way to know where to set them. Nobody publishes what "Bass −1" does, so AMPMOS measures it at your seat, then works out the settings that bring your sound closest to the target you pick: Clean, Balanced or Rich bass.</p>
+        <p>It won't boost into a dip the room causes, since turning up can't fill it. It tells you about those instead. Play the test from your iPhone over AirPlay or Bluetooth, or from the Apple TV so it goes through your TV's settings too.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Measure from your seat.</strong> Twice, so AMPMOS knows how steady your room is.</li>
+        <li><strong>Change one setting at a time.</strong> The step you're on stays on your Lock Screen while you use the remote.</li>
+        <li><strong>Set the plan and check it.</strong> You see before and after, and a card you can share.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="run">
     <div class="wrap spotlight">
       <div>
         <p class="eyebrow">Measure All Speakers</p>
@@ -65,10 +83,14 @@
     </div>
   </section>
 
-  <section class="section" id="features">
+  <section class="section alt" id="features">
     <div class="wrap">
       <h2>Find the problem before you fix it.</h2>
       <div class="features">
+        <div class="feature">
+          <h3>Atmos soundbar levels</h3>
+          <p>Soundbars set their center, surround and height speakers by ear. With an Apple TV, AMPMOS plays each on its own and suggests the level for each one, so voices stay clear and overhead sound isn't lost.</p>
+        </div>
         <div class="feature">
           <h3>Levels, timing and blend</h3>
           <p>See which speakers are louder or quieter than the rest, which arrive early or late, and which partly cancel with the subwoofer at the crossover.</p>
@@ -83,11 +105,7 @@
         </div>
         <div class="feature">
           <h3>Where the bass should be even</h3>
-          <p>See where the bass should be smoothest, and compare subwoofer layouts by how alike every seat sounds. Rooms that open to a hallway or kitchen are simulated with their openings.</p>
-        </div>
-        <div class="feature">
-          <h3>Try another sub</h3>
-          <p>Put a pretend subwoofer anywhere on the plan and see what it does to each seat before you buy one or drag one across the room.</p>
+          <p>See where the bass should be smoothest, and compare subwoofer layouts by how alike every seat sounds. Try a pretend sub anywhere on the plan before you buy one or drag one across the room.</p>
         </div>
         <div class="feature">
           <h3>Check it with the camera</h3>
@@ -98,6 +116,10 @@
           <p>Every run also measures how long sound lingers in each octave, and how that compares with the range for a reference listening room.</p>
         </div>
         <div class="feature">
+          <h3>Every room in your home</h3>
+          <p>Each room keeps its own plan, measurements and soundbar settings, and measures only with its own Apple TV.</p>
+        </div>
+        <div class="feature">
           <h3>Advice you can trust</h3>
           <p>Diagnose explains what room correction can fix and what it can't, like a deep null at one seat. When a phone mic can't tell, AMPMOS says so.</p>
         </div>
@@ -105,17 +127,18 @@
     </div>
   </section>
 
-  <section class="section alt">
+  <section class="section">
     <div class="wrap">
-      <h2>Works alongside your room correction</h2>
-      <p>AMPMOS doesn't replace the calibration in your receiver. Run that first, then use AMPMOS to see what it did and what's left.</p>
+      <h2>Works with what you have</h2>
+      <p><strong>A soundbar.</strong> Any soundbar with settings you can change: bass, treble, subwoofer and dialogue levels, an EQ, or anything else with numbers. Surround and Dolby Atmos soundbars, like 5.1.4 bars, can have their channel levels matched too, with an Apple TV.</p>
+      <p><strong>A receiver.</strong> AMPMOS doesn't replace the calibration in your receiver. Run that first, then use AMPMOS to see what it did and what's left.</p>
       <ul class="sources" aria-label="Room correction systems">
         <li>Anthem ARC</li>
         <li>Dirac Live</li>
         <li>Audyssey</li>
         <li>YPAO</li>
       </ul>
-      <p>Any receiver that plays Dolby Atmos from an Apple TV works, from 2.0 up to 7.1.4. Your iPhone's own microphone is enough to compare speakers and seats with each other. No Apple TV? You can still measure the bass in your room with any player.</p>
+      <p>Measuring each speaker works with any receiver that plays Dolby Atmos from an Apple TV, from 2.0 up to 7.1.4. Your iPhone's own microphone is enough, because AMPMOS compares speakers, seats and settings with each other. No Apple TV? Tune a soundbar over AirPlay or Bluetooth, or measure the bass in your room with any player.</p>
     </div>
   </section>
 </main>
@@ -128,7 +151,7 @@
       <a href="/privacy/">Privacy</a>
       <a href="mailto:alec@ampcreative.studio">Contact</a>
     </nav>
-    <p class="disclaimer">AMPMOS is an independent app. It isn't made by, endorsed by, or affiliated with Anthem, Dirac, Audyssey, Yamaha or Dolby Laboratories. Dolby Atmos is a trademark of Dolby Laboratories. iPhone, iPad and Apple TV are trademarks of Apple Inc.</p>
+    <p class="disclaimer">AMPMOS is an independent app. It isn't made by, endorsed by, or affiliated with Anthem, Dirac, Audyssey, Yamaha or Dolby Laboratories. Dolby Atmos is a trademark of Dolby Laboratories. iPhone, iPad, Apple TV and AirPlay are trademarks of Apple Inc.</p>
   </div>
 </footer>
 </body>
